@@ -1,1 +1,1 @@
-Acá podría ir el logo del FC-EconLab
+Acá podría ir el logo del FC-EconLab ó más bien algo de copyright o algo d eso. En el GSLab no agregan nada.
