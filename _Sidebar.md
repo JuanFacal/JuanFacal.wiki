@@ -1,3 +1,3 @@
 * Introducción
 
-* * Sub-Introducción
+  * Sub-Introducción
